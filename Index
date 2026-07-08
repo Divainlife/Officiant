@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wheeler Fortune Wedding Officiant Services</title>
+<style>
+    body {
+        font-family: 'Lato', sans-serif;
+        margin: 0;
+        background: #faf7f5;
+        color: #333;
+    }
+    header {
+        background: #fff;
+        padding: 40px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        text-align: center;
+        border-bottom: 1px solid #eee;
+    }
+    header img {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin: 20px;
+        border: 6px solid #f2e9e4;
+    }
+    header .intro {
+        max-width: 600px;
+    }
+    h1, h2, h3 {
+        font-family: 'Playfair Display', serif;
+        margin-bottom: 10px;
+    }
+    section {
+        padding: 40px 20px;
+        max-width: 900px;
+        margin: auto;
+    }
+    .divider {
+        height: 2px;
+        background: #e5d8d0;
+        margin: 40px auto;
+        width: 80%;
+    }
+    footer {
+        text-align: center;
+        padding: 40px;
+        background: #f2e9e4;
+        margin-top: 40px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+<header>
+    <img src="headshot.jpg" alt="Catrina Wheeler Headshot">
+    <div class="intro">
+        <h1>Wheeler Fortune Wedding Officiant Services</h1>
+        <p>Where Your Love Story Becomes a Ceremony</p>
+    </div>
+</header>
+
+<div class="divider"></div>
+
+<!-- 1. Homepage -->
+<section>
+    <h2>Homepage</h2>
+    <p>Your wedding ceremony is the heart of your celebration — the moment you stand together, surrounded by the people who matter most, and promise a future built on love.</p>
+</section>
+
+<div class="divider"></div>
+
+<!-- 2. Officiant Bio -->
+<section>
+    <h2>Meet Your Officiant — Catrina Wheeler</h2>
+    <p>I believe your ceremony should feel effortless, meaningful, and beautifully delivered. As an ordained minister through American Marriage Ministries, I bring sincerity, intention, and a gentle presence to every wedding I officiate.</p>
+</section>
+
+<div class="divider"></div>
+
+<!-- 3. Ceremony Packages -->
+<section>
+    <h2>Ceremony Packages</h2>
+    <h3>Simple & Sweet</h3>
+    <p>A short, heartfelt ceremony perfect for elopements or intimate gatherings.</p>
+
+    <h3>Personalized Ceremony</h3>
+    <p>A warm, romantic ceremony tailored to your story, tone, and preferences.</p>
+
+    <h3>Premium Wedding Experience</h3>
+    <p>Includes rehearsal, custom vows, unity ritual design, and full personalization.</p>
+</section>
+
+<div class="divider"></div>
+
+<!-- 4. Marriage License Guide -->
+<section>
+    <h2>Marriage License Guide (New Jersey)</h2>
+    <p><strong>Requirements:</strong> Valid ID, proof of address, $28 fee, one witness.</p>
+    <p><strong>Rules:</strong> 72‑hour waiting period, license valid 30 days, two witnesses required at ceremony.</p>
+    <p><strong>Where to Apply:</strong> Municipal clerk’s office.</p>
+</section>
+
+<div class="divider"></div>
+
+<!-- 5. FAQ -->
+<section>
+    <h2>Frequently Asked Questions</h2>
+    <p>Witness requirements, travel, vows, readings, unity rituals, ceremony length, license filing.</p>
+</section>
+
+<div class="divider"></div>
+
+<!-- 6. Welcome Packet -->
+<section>
+    <h2>Welcome Packet</h2>
+    <p>Warm introduction, ceremony timeline, license instructions, vow guidance, unity ritual options, day‑of expectations.</p>
+</section>
+
+<div class="divider"></div>
+
+<!-- 7. Ceremony Planning Guide -->
+<section>
+    <h2>Ceremony Planning Guide</h2>
+    <p>Timeline, license checklist, tone options, vows, readings, unity rituals, rehearsal details.</p>
+</section>
+
+<div class="divider"></div>
+
+<!-- 8. Ceremony Questionnaire -->
+<section>
+    <h2>Ceremony Questionnaire</h2>
+    <p>Couple info, ceremony details, love story, tone, vows, readings, unity rituals, family elements, logistics, license details.</p>
+</section>
+
+<div class="divider"></div>
+
+<!-- 9. Client Onboarding Form -->
+<section>
+    <h2>Client Onboarding Form</h2>
+    <p>Contact info, vendor details, license info, ceremony preferences, love story, logistics, special requests.</p>
+</section>
+
+<div class="divider"></div>
+
+<!-- 10. Unity Ritual Guide -->
+<section>
+    <h2>Unity Ritual Guide</h2>
+    <p>Sand ceremony, unity candle, handfasting, wine box, rose exchange, family rituals, cultural rituals.</p>
+</section>
+
+<div class="divider"></div>
+
+<!-- 11. Wedding Script Library -->
+<section>
+    <h2>Wedding Script Library</h2>
+    <p>Warm & Romantic, Short & Sweet, Story‑Driven, Modern & Minimal, Spiritual Non‑Denominational, Unity Ritual Ceremony.</p>
+</section>
+
+<div class="divider"></div>
+
+<!-- 12. Officiant Operations Manual -->
+<section>
+    <h2>Officiant Operations Manual</h2>
+    <p>Mission, brand identity, intake workflow, planning workflow, script development, license procedures, ceremony day protocols, rehearsal procedures, post‑ceremony workflow, communication standards, recordkeeping, brand standards.</p>
+</section>
+
+<div class="divider"></div>
+
+<!-- 13. Brand Kit -->
+<section>
+    <h2>Brand Kit</h2>
+    <p>Color palette, typography, imagery style, messaging pillars, brand voice, presentation standards.</p>
+</section>
+
+<div class="divider"></div>
+
+<footer>
+    <p>© Wheeler Fortune Wedding Officiant Services</p>
+    <p>Email: Wheeler_Fortune@outlook.com</p>
+    <p>Serving Burlington, Camden, Mercer & surrounding NJ communities</p>
+</footer>
+
+</body>
+</html>
